@@ -1,10 +1,370 @@
 {
-  "updated_at": "2026-11-22T07:58:15Z",
+  "updated_at": "2026-11-22T20:19:19Z",
   "source": "GitHub Search API",
   "refresh_hours": 6,
   "last_batch_count": 10,
-  "search_page": 4,
+  "search_page": 5,
   "items": [
+    {
+      "id": "mcbridet/Blue",
+      "full_name": "mcbridet/Blue",
+      "owner": "mcbridet",
+      "name": "Blue",
+      "html_url": "https://github.com/mcbridet/Blue",
+      "cover": "https://opengraph.githubassets.com/1/mcbridet/Blue",
+      "description": "A blazing-fast, feature-rich Apple Mac OS 8, 9 & Pippin runtime",
+      "editor_note": "",
+      "stars": 2,
+      "language": "C",
+      "license": "GPL-2.0",
+      "updated_at": "2026-11-21T23:28:09Z",
+      "category": "模拟器",
+      "tags": [
+        "68k",
+        "classic",
+        "emulator"
+      ],
+      "topics": [
+        "68k",
+        "classic",
+        "emulator",
+        "g3",
+        "imac",
+        "jit",
+        "mac",
+        "macintosh",
+        "macos",
+        "os8",
+        "os9",
+        "pippin",
+        "powermac",
+        "powerpc",
+        "retro",
+        "runtime",
+        "vintage",
+        "vintage-computers",
+        "vintage-computing"
+      ],
+      "visual": "default",
+      "curated_index": 1,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "SinlessDevil/ZumaClone",
+      "full_name": "SinlessDevil/ZumaClone",
+      "owner": "SinlessDevil",
+      "name": "ZumaClone",
+      "html_url": "https://github.com/SinlessDevil/ZumaClone",
+      "cover": "https://opengraph.githubassets.com/1/SinlessDevil/ZumaClone",
+      "description": "Zuma-Deluxe 3D Clone is a Unity-powered clone of the classic arcade Zuma.",
+      "editor_note": "",
+      "stars": 55,
+      "language": "C#",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-16T09:23:07Z",
+      "category": "游戏",
+      "tags": [
+        "game",
+        "game3d",
+        "pet project"
+      ],
+      "topics": [
+        "game",
+        "game3d",
+        "pet-project",
+        "retro",
+        "retro-game",
+        "retro-games",
+        "unity",
+        "unity3d",
+        "unity3d-game",
+        "zuma",
+        "zuma-blitz",
+        "zuma-clone",
+        "zuma-deluxe",
+        "zumas-revenge"
+      ],
+      "visual": "default",
+      "curated_index": 0,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "boyuchengz/archers-arcade",
+      "full_name": "boyuchengz/archers-arcade",
+      "owner": "boyuchengz",
+      "name": "archers-arcade",
+      "html_url": "https://github.com/boyuchengz/archers-arcade",
+      "cover": "https://opengraph.githubassets.com/1/boyuchengz/archers-arcade",
+      "description": "Arrow Tower, Gomoku and 2048 on one Game Boy Color cartridge. Made for the ModRetro Chromatic.",
+      "editor_note": "",
+      "stars": 1,
+      "language": "C",
+      "license": "MIT",
+      "updated_at": "2026-11-15T22:54:51Z",
+      "category": "编辑器",
+      "tags": [
+        "2048",
+        "gameboy",
+        "gameboy color"
+      ],
+      "topics": [
+        "2048",
+        "gameboy",
+        "gameboy-color",
+        "gb-studio",
+        "gbc",
+        "gbdk",
+        "gomoku",
+        "homebrew",
+        "pixel-art",
+        "platformer",
+        "retro-games"
+      ],
+      "visual": "default",
+      "curated_index": 2,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "l-Vladislav/bash-me-up",
+      "full_name": "l-Vladislav/bash-me-up",
+      "owner": "l-Vladislav",
+      "name": "bash-me-up",
+      "html_url": "https://github.com/l-Vladislav/bash-me-up",
+      "cover": "https://opengraph.githubassets.com/1/l-Vladislav/bash-me-up",
+      "description": "Portfolio that boots on a 1984 monochrome CRT terminal: amber/green phosphor, real barrel distortion (React + TypeScript)",
+      "editor_note": "",
+      "stars": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-11-12T09:29:51Z",
+      "category": "工具",
+      "tags": [
+        "crt",
+        "portfolio",
+        "react"
+      ],
+      "topics": [
+        "crt",
+        "portfolio",
+        "react",
+        "retro",
+        "terminal",
+        "typescript",
+        "vite"
+      ],
+      "visual": "default",
+      "curated_index": 3,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "vs-sr-dev/pc-highlander",
+      "full_name": "vs-sr-dev/pc-highlander",
+      "owner": "vs-sr-dev",
+      "name": "pc-highlander",
+      "html_url": "https://github.com/vs-sr-dev/pc-highlander",
+      "cover": "https://opengraph.githubassets.com/1/vs-sr-dev/pc-highlander",
+      "description": "Native PC reimplementation of Highlander: The Last of the MacLeods (Atari Jaguar CD, 1995). Engine documentation, disc-format reverse engineering and extraction tools. BYOA.",
+      "editor_note": "",
+      "stars": 6,
+      "language": "C",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-11T23:35:22Z",
+      "category": "游戏",
+      "tags": [
+        "3d engine",
+        "68000",
+        "atari"
+      ],
+      "topics": [
+        "3d-engine",
+        "68000",
+        "atari",
+        "atari-jaguar",
+        "c99",
+        "cinepak",
+        "file-formats",
+        "game-preservation",
+        "highlander",
+        "jaguar-cd",
+        "reimplementation",
+        "retrogaming",
+        "reverse-engineering",
+        "sdl3",
+        "source-port"
+      ],
+      "visual": "default",
+      "curated_index": 7,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "Architeg/miyoo-better-favorites",
+      "full_name": "Architeg/miyoo-better-favorites",
+      "owner": "Architeg",
+      "name": "miyoo-better-favorites",
+      "html_url": "https://github.com/Architeg/miyoo-better-favorites",
+      "cover": "https://opengraph.githubassets.com/1/Architeg/miyoo-better-favorites",
+      "description": "⭐ An alternative Favorites app for Miyoo Mini and Mini Plus running Onion OS.",
+      "editor_note": "",
+      "stars": 6,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-08T15:58:43Z",
+      "category": "模拟器",
+      "tags": [
+        "cplusplus",
+        "cpp",
+        "favorites"
+      ],
+      "topics": [
+        "cplusplus",
+        "cpp",
+        "favorites",
+        "game-launcher-software",
+        "miyoo",
+        "miyoo-mini",
+        "miyoo-mini-plus",
+        "miyoomini",
+        "miyoomini-plus",
+        "onionos",
+        "retro-gaming",
+        "retro-handheld",
+        "retroarch",
+        "retrogaming",
+        "retrohandheld",
+        "sdl12"
+      ],
+      "visual": "default",
+      "curated_index": 8,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "liquid-wq/mega-raw",
+      "full_name": "liquid-wq/mega-raw",
+      "owner": "liquid-wq",
+      "name": "mega-raw",
+      "html_url": "https://github.com/liquid-wq/mega-raw",
+      "cover": "https://opengraph.githubassets.com/1/liquid-wq/mega-raw",
+      "description": "RetroAchievements on real Mega Drive / Genesis hardware via the Mega EverDrive. No emulator, no ROM patch — a custom FPGA mapper reads the game live over USB.",
+      "editor_note": "",
+      "stars": 2,
+      "language": "HTML",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-06T18:27:31Z",
+      "category": "模拟器",
+      "tags": [
+        "everdrive core",
+        "everdrive pro",
+        "fpga"
+      ],
+      "topics": [
+        "everdrive-core",
+        "everdrive-pro",
+        "fpga",
+        "genesis",
+        "mega-drive",
+        "retro-gaming",
+        "retroachievements",
+        "retrogaming",
+        "sega",
+        "sega-genesis",
+        "sega-mega-drive"
+      ],
+      "visual": "default",
+      "curated_index": 5,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "Mhamad6000/retroui-svelte",
+      "full_name": "Mhamad6000/retroui-svelte",
+      "owner": "Mhamad6000",
+      "name": "retroui-svelte",
+      "html_url": "https://github.com/Mhamad6000/retroui-svelte",
+      "cover": "https://opengraph.githubassets.com/1/Mhamad6000/retroui-svelte",
+      "description": "A retro-styled UI component library for Svelte applications.",
+      "editor_note": "",
+      "stars": 75,
+      "language": "Svelte",
+      "license": "MIT",
+      "updated_at": "2026-11-06T15:38:06Z",
+      "category": "工具",
+      "tags": [
+        "component library",
+        "retro",
+        "retroui"
+      ],
+      "topics": [
+        "component-library",
+        "retro",
+        "retroui",
+        "shadcn-svelte",
+        "svelte",
+        "sveltekit",
+        "tailwind",
+        "tailwindcss",
+        "ui-library"
+      ],
+      "visual": "default",
+      "curated_index": 6,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "hacksynth/chromebit-console",
+      "full_name": "hacksynth/chromebit-console",
+      "owner": "hacksynth",
+      "name": "chromebit-console",
+      "html_url": "https://github.com/hacksynth/chromebit-console",
+      "cover": "https://opengraph.githubassets.com/1/hacksynth/chromebit-console",
+      "description": "Retro console for ASUS Chromebit CS10 (Arch Linux ARM): RetroArch + EmulationStation + NAS ROMs",
+      "editor_note": "",
+      "stars": 0,
+      "language": "Shell",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-06T11:09:25Z",
+      "category": "模拟器",
+      "tags": [
+        "archlinuxarm",
+        "chromebook",
+        "emulationstation"
+      ],
+      "topics": [
+        "archlinuxarm",
+        "chromebook",
+        "emulationstation",
+        "retrogaming"
+      ],
+      "visual": "default",
+      "curated_index": 4,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
+    {
+      "id": "LLeny/holani-retro",
+      "full_name": "LLeny/holani-retro",
+      "owner": "LLeny",
+      "name": "holani-retro",
+      "html_url": "https://github.com/LLeny/holani-retro",
+      "cover": "https://opengraph.githubassets.com/1/LLeny/holani-retro",
+      "description": "Libretro implementation of holani, an Atari Lynx emulator",
+      "editor_note": "",
+      "stars": 6,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "updated_at": "2026-10-08T11:54:19Z",
+      "category": "模拟器",
+      "tags": [
+        "atari",
+        "emulator",
+        "libretro"
+      ],
+      "topics": [
+        "atari",
+        "emulator",
+        "libretro",
+        "lynx"
+      ],
+      "visual": "default",
+      "curated_index": 9,
+      "first_seen_at": "2026-11-22T20:19:19Z"
+    },
     {
       "id": "0xNorin/midnight-royale-poker",
       "full_name": "0xNorin/midnight-royale-poker",
@@ -6340,6 +6700,35 @@
       "first_seen_at": "2026-11-14T07:35:54Z"
     },
     {
+      "id": "epsilon537/boxlambda",
+      "full_name": "epsilon537/boxlambda",
+      "owner": "epsilon537",
+      "name": "boxlambda",
+      "html_url": "https://github.com/epsilon537/boxlambda",
+      "cover": "https://opengraph.githubassets.com/1/epsilon537/boxlambda",
+      "description": "FPGA based microcomputer sandbox for software and RTL experimentation",
+      "editor_note": "",
+      "stars": 87,
+      "language": "VHDL",
+      "license": "MIT",
+      "updated_at": "2026-11-19T10:59:44Z",
+      "category": "工具",
+      "tags": [
+        "fpga",
+        "microcomputer",
+        "retro"
+      ],
+      "topics": [
+        "fpga",
+        "microcomputer",
+        "retro",
+        "rtl"
+      ],
+      "visual": "default",
+      "curated_index": 3,
+      "first_seen_at": "2026-11-13T20:28:47Z"
+    },
+    {
       "id": "UnityCrown39312/luis-resocket",
       "full_name": "UnityCrown39312/luis-resocket",
       "owner": "UnityCrown39312",
@@ -6533,35 +6922,6 @@
       ],
       "visual": "default",
       "curated_index": 9,
-      "first_seen_at": "2026-11-13T20:28:47Z"
-    },
-    {
-      "id": "epsilon537/boxlambda",
-      "full_name": "epsilon537/boxlambda",
-      "owner": "epsilon537",
-      "name": "boxlambda",
-      "html_url": "https://github.com/epsilon537/boxlambda",
-      "cover": "https://opengraph.githubassets.com/1/epsilon537/boxlambda",
-      "description": "FPGA based microcomputer sandbox for software and RTL experimentation",
-      "editor_note": "",
-      "stars": 85,
-      "language": "VHDL",
-      "license": "MIT",
-      "updated_at": "2026-11-04T16:30:22Z",
-      "category": "工具",
-      "tags": [
-        "fpga",
-        "microcomputer",
-        "retro"
-      ],
-      "topics": [
-        "fpga",
-        "microcomputer",
-        "retro",
-        "rtl"
-      ],
-      "visual": "default",
-      "curated_index": 3,
       "first_seen_at": "2026-11-13T20:28:47Z"
     },
     {
@@ -7830,6 +8190,49 @@
       "first_seen_at": "2026-11-11T20:11:00Z"
     },
     {
+      "id": "jhonnaker1/bmatarist",
+      "full_name": "jhonnaker1/bmatarist",
+      "owner": "jhonnaker1",
+      "name": "bmatarist",
+      "html_url": "https://github.com/jhonnaker1/bmatarist",
+      "cover": "https://opengraph.githubassets.com/1/jhonnaker1/bmatarist",
+      "description": "Bare metal Atari ST, STE, TT and Falcon emulator for the Raspberry Pi, using Hatari (based on BMApple2, BMCoco, BMA800XL and BMC64)",
+      "editor_note": "",
+      "stars": 8,
+      "language": "C",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-18T16:16:54Z",
+      "category": "模拟器",
+      "tags": [
+        "68k",
+        "atari",
+        "atari falcon"
+      ],
+      "topics": [
+        "68k",
+        "atari",
+        "atari-falcon",
+        "atari-st",
+        "atari-ste",
+        "atari-tt",
+        "bare-metal",
+        "circle",
+        "emulator",
+        "emutos",
+        "hatari",
+        "motorola-68000",
+        "raspberry-pi",
+        "raspberry-pi-4",
+        "raspberry-pi-5",
+        "retrocomputing",
+        "retrogaming",
+        "vintage-computer"
+      ],
+      "visual": "default",
+      "curated_index": 1,
+      "first_seen_at": "2026-11-11T20:11:00Z"
+    },
+    {
       "id": "Shilo/PixelDoll",
       "full_name": "Shilo/PixelDoll",
       "owner": "Shilo",
@@ -7883,10 +8286,10 @@
       "cover": "https://opengraph.githubassets.com/1/jval1972/DelphiDoom",
       "description": "Source port of Doom, Heretic, Hexen and Strife developed in Delphi",
       "editor_note": "",
-      "stars": 66,
+      "stars": 67,
       "language": "Pascal",
       "license": "NOASSERTION",
-      "updated_at": "2026-11-16T20:36:49Z",
+      "updated_at": "2026-11-17T23:47:43Z",
       "category": "游戏",
       "tags": [
         "delphi",
@@ -7911,49 +8314,6 @@
       ],
       "visual": "default",
       "curated_index": 0,
-      "first_seen_at": "2026-11-11T20:11:00Z"
-    },
-    {
-      "id": "jhonnaker1/bmatarist",
-      "full_name": "jhonnaker1/bmatarist",
-      "owner": "jhonnaker1",
-      "name": "bmatarist",
-      "html_url": "https://github.com/jhonnaker1/bmatarist",
-      "cover": "https://opengraph.githubassets.com/1/jhonnaker1/bmatarist",
-      "description": "Bare metal Atari ST, STE, TT and Falcon emulator for the Raspberry Pi, using Hatari (based on BMApple2, BMCoco, BMA800XL and BMC64)",
-      "editor_note": "",
-      "stars": 7,
-      "language": "C",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-13T20:10:00Z",
-      "category": "模拟器",
-      "tags": [
-        "68k",
-        "atari",
-        "atari falcon"
-      ],
-      "topics": [
-        "68k",
-        "atari",
-        "atari-falcon",
-        "atari-st",
-        "atari-ste",
-        "atari-tt",
-        "bare-metal",
-        "circle",
-        "emulator",
-        "emutos",
-        "hatari",
-        "motorola-68000",
-        "raspberry-pi",
-        "raspberry-pi-4",
-        "raspberry-pi-5",
-        "retrocomputing",
-        "retrogaming",
-        "vintage-computer"
-      ],
-      "visual": "default",
-      "curated_index": 1,
       "first_seen_at": "2026-11-11T20:11:00Z"
     },
     {
@@ -10894,6 +11254,35 @@
       "first_seen_at": "2026-11-07T22:42:34Z"
     },
     {
+      "id": "JBDCE/grandiaRemasteredRedux",
+      "full_name": "JBDCE/grandiaRemasteredRedux",
+      "owner": "JBDCE",
+      "name": "grandiaRemasteredRedux",
+      "html_url": "https://github.com/JBDCE/grandiaRemasteredRedux",
+      "cover": "https://opengraph.githubassets.com/1/JBDCE/grandiaRemasteredRedux",
+      "description": "Port of the Grandia ReDux Romhack from 2011",
+      "editor_note": "",
+      "stars": 20,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-19T03:23:54Z",
+      "category": "工具",
+      "tags": [
+        "modding",
+        "port",
+        "python3"
+      ],
+      "topics": [
+        "modding",
+        "port",
+        "python3",
+        "retrogaming"
+      ],
+      "visual": "default",
+      "curated_index": 3,
+      "first_seen_at": "2026-11-07T22:42:34Z"
+    },
+    {
       "id": "therealjkvalentine/i76-everywhere",
       "full_name": "therealjkvalentine/i76-everywhere",
       "owner": "therealjkvalentine",
@@ -10929,35 +11318,6 @@
       "first_seen_at": "2026-11-07T22:42:34Z"
     },
     {
-      "id": "JBDCE/grandiaRemasteredRedux",
-      "full_name": "JBDCE/grandiaRemasteredRedux",
-      "owner": "JBDCE",
-      "name": "grandiaRemasteredRedux",
-      "html_url": "https://github.com/JBDCE/grandiaRemasteredRedux",
-      "cover": "https://opengraph.githubassets.com/1/JBDCE/grandiaRemasteredRedux",
-      "description": "Port of the Grandia ReDux Romhack from 2011",
-      "editor_note": "",
-      "stars": 19,
-      "language": "Python",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-15T11:31:13Z",
-      "category": "工具",
-      "tags": [
-        "modding",
-        "port",
-        "python3"
-      ],
-      "topics": [
-        "modding",
-        "port",
-        "python3",
-        "retrogaming"
-      ],
-      "visual": "default",
-      "curated_index": 3,
-      "first_seen_at": "2026-11-07T22:42:34Z"
-    },
-    {
       "id": "rossdrew/EmuRoxLab",
       "full_name": "rossdrew/EmuRoxLab",
       "owner": "rossdrew",
@@ -10990,6 +11350,41 @@
       ],
       "visual": "default",
       "curated_index": 5,
+      "first_seen_at": "2026-11-07T22:42:34Z"
+    },
+    {
+      "id": "retr0h/grind",
+      "full_name": "retr0h/grind",
+      "owner": "retr0h",
+      "name": "grind",
+      "html_url": "https://github.com/retr0h/grind",
+      "cover": "https://opengraph.githubassets.com/1/retr0h/grind",
+      "description": "☕ An 8-bit retro terminal timer.",
+      "editor_note": "",
+      "stars": 0,
+      "language": "Go",
+      "license": "MIT",
+      "updated_at": "2026-11-12T05:03:08Z",
+      "category": "工具",
+      "tags": [
+        "8 bit",
+        "cli",
+        "golang"
+      ],
+      "topics": [
+        "8-bit",
+        "cli",
+        "golang",
+        "grind",
+        "macos",
+        "retro",
+        "terminal",
+        "timer",
+        "tmux",
+        "tmux-plugin"
+      ],
+      "visual": "default",
+      "curated_index": 9,
       "first_seen_at": "2026-11-07T22:42:34Z"
     },
     {
@@ -11079,41 +11474,6 @@
       "first_seen_at": "2026-11-07T22:42:34Z"
     },
     {
-      "id": "retr0h/grind",
-      "full_name": "retr0h/grind",
-      "owner": "retr0h",
-      "name": "grind",
-      "html_url": "https://github.com/retr0h/grind",
-      "cover": "https://opengraph.githubassets.com/1/retr0h/grind",
-      "description": "☕ An 8-bit retro terminal timer.",
-      "editor_note": "",
-      "stars": 0,
-      "language": "Go",
-      "license": "MIT",
-      "updated_at": "2026-11-06T20:01:41Z",
-      "category": "工具",
-      "tags": [
-        "8 bit",
-        "cli",
-        "golang"
-      ],
-      "topics": [
-        "8-bit",
-        "cli",
-        "golang",
-        "grind",
-        "macos",
-        "retro",
-        "terminal",
-        "timer",
-        "tmux",
-        "tmux-plugin"
-      ],
-      "visual": "default",
-      "curated_index": 9,
-      "first_seen_at": "2026-11-07T22:42:34Z"
-    },
-    {
       "id": "VjAlbert/Mr.Emulator",
       "full_name": "VjAlbert/Mr.Emulator",
       "owner": "VjAlbert",
@@ -11187,6 +11547,38 @@
       "visual": "default",
       "curated_index": 2,
       "first_seen_at": "2026-11-07T22:42:34Z"
+    },
+    {
+      "id": "codebase/amiga-game-kit",
+      "full_name": "codebase/amiga-game-kit",
+      "owner": "codebase",
+      "name": "amiga-game-kit",
+      "html_url": "https://github.com/codebase/amiga-game-kit",
+      "cover": "https://opengraph.githubassets.com/1/codebase/amiga-game-kit",
+      "description": "Build real Commodore Amiga games with AI agents: C toolchain, headless emulator tests, and art, sound and video pipelines.",
+      "editor_note": "",
+      "stars": 31,
+      "language": "Python",
+      "license": "MIT",
+      "updated_at": "2026-11-21T20:23:56Z",
+      "category": "编辑器",
+      "tags": [
+        "68000",
+        "ai agents",
+        "amiga"
+      ],
+      "topics": [
+        "68000",
+        "ai-agents",
+        "amiga",
+        "gamedev",
+        "mcp",
+        "pixel-art",
+        "retro-gaming"
+      ],
+      "visual": "default",
+      "curated_index": 8,
+      "first_seen_at": "2026-11-07T13:57:50Z"
     },
     {
       "id": "madvintager/RomSieve",
@@ -11304,38 +11696,6 @@
       ],
       "visual": "default",
       "curated_index": 9,
-      "first_seen_at": "2026-11-07T13:57:50Z"
-    },
-    {
-      "id": "codebase/amiga-game-kit",
-      "full_name": "codebase/amiga-game-kit",
-      "owner": "codebase",
-      "name": "amiga-game-kit",
-      "html_url": "https://github.com/codebase/amiga-game-kit",
-      "cover": "https://opengraph.githubassets.com/1/codebase/amiga-game-kit",
-      "description": "Build real Commodore Amiga games with AI agents: C toolchain, headless emulator tests, and art, sound and video pipelines.",
-      "editor_note": "",
-      "stars": 30,
-      "language": "Python",
-      "license": "MIT",
-      "updated_at": "2026-11-15T10:30:32Z",
-      "category": "编辑器",
-      "tags": [
-        "68000",
-        "ai agents",
-        "amiga"
-      ],
-      "topics": [
-        "68000",
-        "ai-agents",
-        "amiga",
-        "gamedev",
-        "mcp",
-        "pixel-art",
-        "retro-gaming"
-      ],
-      "visual": "default",
-      "curated_index": 8,
       "first_seen_at": "2026-11-07T13:57:50Z"
     },
     {
@@ -17408,6 +17768,41 @@
       "first_seen_at": "2026-10-30T22:57:19Z"
     },
     {
+      "id": "ReKindleOS/ReKindle",
+      "full_name": "ReKindleOS/ReKindle",
+      "owner": "ReKindleOS",
+      "name": "ReKindle",
+      "html_url": "https://github.com/ReKindleOS/ReKindle",
+      "cover": "https://opengraph.githubassets.com/1/ReKindleOS/ReKindle",
+      "description": "Your Kindle Upgraded",
+      "editor_note": "",
+      "stars": 209,
+      "language": "HTML",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-16T06:55:57Z",
+      "category": "工具",
+      "tags": [
+        "e ink",
+        "kindle",
+        "kobo"
+      ],
+      "topics": [
+        "e-ink",
+        "kindle",
+        "kobo",
+        "os",
+        "productivity",
+        "retro",
+        "tablet",
+        "webapp",
+        "webapplication",
+        "website"
+      ],
+      "visual": "default",
+      "curated_index": 5,
+      "first_seen_at": "2026-10-30T22:57:19Z"
+    },
+    {
       "id": "ldechoux/gbe",
       "full_name": "ldechoux/gbe",
       "owner": "ldechoux",
@@ -17442,41 +17837,6 @@
       ],
       "visual": "default",
       "curated_index": 1,
-      "first_seen_at": "2026-10-30T22:57:19Z"
-    },
-    {
-      "id": "ReKindleOS/ReKindle",
-      "full_name": "ReKindleOS/ReKindle",
-      "owner": "ReKindleOS",
-      "name": "ReKindle",
-      "html_url": "https://github.com/ReKindleOS/ReKindle",
-      "cover": "https://opengraph.githubassets.com/1/ReKindleOS/ReKindle",
-      "description": "Your Kindle Upgraded",
-      "editor_note": "",
-      "stars": 207,
-      "language": "HTML",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-12T03:58:02Z",
-      "category": "工具",
-      "tags": [
-        "e ink",
-        "kindle",
-        "kobo"
-      ],
-      "topics": [
-        "e-ink",
-        "kindle",
-        "kobo",
-        "os",
-        "productivity",
-        "retro",
-        "tablet",
-        "webapp",
-        "webapplication",
-        "website"
-      ],
-      "visual": "default",
-      "curated_index": 5,
       "first_seen_at": "2026-10-30T22:57:19Z"
     },
     {
@@ -21635,6 +21995,36 @@
       "first_seen_at": "2026-10-27T06:15:02Z"
     },
     {
+      "id": "ericreinsmidt/plastron",
+      "full_name": "ericreinsmidt/plastron",
+      "owner": "ericreinsmidt",
+      "name": "plastron",
+      "html_url": "https://github.com/ericreinsmidt/plastron",
+      "cover": "https://opengraph.githubassets.com/1/ericreinsmidt/plastron",
+      "description": "a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2",
+      "editor_note": "",
+      "stars": 5,
+      "language": "Shell",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-18T14:58:59Z",
+      "category": "工具",
+      "tags": [
+        "gkd pixel2",
+        "handheld gaming",
+        "linux gaming"
+      ],
+      "topics": [
+        "gkd-pixel2",
+        "handheld-gaming",
+        "linux-gaming",
+        "retrogaming",
+        "trimui-brick"
+      ],
+      "visual": "default",
+      "curated_index": 3,
+      "first_seen_at": "2026-10-27T06:15:02Z"
+    },
+    {
       "id": "mehmetraif/OSD-OS",
       "full_name": "mehmetraif/OSD-OS",
       "owner": "mehmetraif",
@@ -21795,36 +22185,6 @@
       ],
       "visual": "default",
       "curated_index": 0,
-      "first_seen_at": "2026-10-27T06:15:02Z"
-    },
-    {
-      "id": "ericreinsmidt/plastron",
-      "full_name": "ericreinsmidt/plastron",
-      "owner": "ericreinsmidt",
-      "name": "plastron",
-      "html_url": "https://github.com/ericreinsmidt/plastron",
-      "cover": "https://opengraph.githubassets.com/1/ericreinsmidt/plastron",
-      "description": "a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2",
-      "editor_note": "",
-      "stars": 4,
-      "language": "Shell",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-10T06:43:06Z",
-      "category": "工具",
-      "tags": [
-        "gkd pixel2",
-        "handheld gaming",
-        "linux gaming"
-      ],
-      "topics": [
-        "gkd-pixel2",
-        "handheld-gaming",
-        "linux-gaming",
-        "retrogaming",
-        "trimui-brick"
-      ],
-      "visual": "default",
-      "curated_index": 3,
       "first_seen_at": "2026-10-27T06:15:02Z"
     },
     {
@@ -31467,6 +31827,41 @@
       "first_seen_at": "2026-10-19T22:53:54Z"
     },
     {
+      "id": "mmontag/chip-player-js",
+      "full_name": "mmontag/chip-player-js",
+      "owner": "mmontag",
+      "name": "chip-player-js",
+      "html_url": "https://github.com/mmontag/chip-player-js",
+      "cover": "https://opengraph.githubassets.com/1/mmontag/chip-player-js",
+      "description": "Web-based music player for a variety of video game and chiptune music formats.",
+      "editor_note": "",
+      "stars": 508,
+      "language": "C",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-14T20:39:41Z",
+      "category": "游戏",
+      "tags": [
+        "c64",
+        "chiptunes",
+        "mdx"
+      ],
+      "topics": [
+        "c64",
+        "chiptunes",
+        "mdx",
+        "midi",
+        "music-player",
+        "retro",
+        "sid",
+        "spc",
+        "vgm",
+        "video-games"
+      ],
+      "visual": "default",
+      "curated_index": 9,
+      "first_seen_at": "2026-10-19T22:53:54Z"
+    },
+    {
       "id": "lazardjokovic/discwright",
       "full_name": "lazardjokovic/discwright",
       "owner": "lazardjokovic",
@@ -31526,41 +31921,6 @@
       ],
       "visual": "default",
       "curated_index": 3,
-      "first_seen_at": "2026-10-19T22:53:54Z"
-    },
-    {
-      "id": "mmontag/chip-player-js",
-      "full_name": "mmontag/chip-player-js",
-      "owner": "mmontag",
-      "name": "chip-player-js",
-      "html_url": "https://github.com/mmontag/chip-player-js",
-      "cover": "https://opengraph.githubassets.com/1/mmontag/chip-player-js",
-      "description": "Web-based music player for a variety of video game and chiptune music formats.",
-      "editor_note": "",
-      "stars": 505,
-      "language": "C",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-07T03:58:43Z",
-      "category": "游戏",
-      "tags": [
-        "c64",
-        "chiptunes",
-        "mdx"
-      ],
-      "topics": [
-        "c64",
-        "chiptunes",
-        "mdx",
-        "midi",
-        "music-player",
-        "retro",
-        "sid",
-        "spc",
-        "vgm",
-        "video-games"
-      ],
-      "visual": "default",
-      "curated_index": 9,
       "first_seen_at": "2026-10-19T22:53:54Z"
     },
     {
@@ -31781,6 +32141,40 @@
       "first_seen_at": "2026-10-19T22:53:54Z"
     },
     {
+      "id": "murkantor/Project-Midas",
+      "full_name": "murkantor/Project-Midas",
+      "owner": "murkantor",
+      "name": "Project-Midas",
+      "html_url": "https://github.com/murkantor/Project-Midas",
+      "cover": "https://opengraph.githubassets.com/1/murkantor/Project-Midas",
+      "description": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op, netplay and mods in development.",
+      "editor_note": "",
+      "stars": 449,
+      "language": "C",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-22T04:31:41Z",
+      "category": "游戏",
+      "tags": [
+        "decompilation",
+        "game port",
+        "goldeneye"
+      ],
+      "topics": [
+        "decompilation",
+        "game-port",
+        "goldeneye",
+        "goldeneye-007",
+        "n64",
+        "opengl",
+        "pc-port",
+        "retrogaming",
+        "sdl2"
+      ],
+      "visual": "default",
+      "curated_index": 0,
+      "first_seen_at": "2026-10-19T14:39:16Z"
+    },
+    {
       "id": "purelogiccode/SimpleLauncher",
       "full_name": "purelogiccode/SimpleLauncher",
       "owner": "purelogiccode",
@@ -31875,40 +32269,6 @@
       ],
       "visual": "default",
       "curated_index": 5,
-      "first_seen_at": "2026-10-19T14:39:16Z"
-    },
-    {
-      "id": "murkantor/Project-Midas",
-      "full_name": "murkantor/Project-Midas",
-      "owner": "murkantor",
-      "name": "Project-Midas",
-      "html_url": "https://github.com/murkantor/Project-Midas",
-      "cover": "https://opengraph.githubassets.com/1/murkantor/Project-Midas",
-      "description": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op, netplay and mods in development.",
-      "editor_note": "",
-      "stars": 441,
-      "language": "C",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-17T19:26:36Z",
-      "category": "游戏",
-      "tags": [
-        "decompilation",
-        "game port",
-        "goldeneye"
-      ],
-      "topics": [
-        "decompilation",
-        "game-port",
-        "goldeneye",
-        "goldeneye-007",
-        "n64",
-        "opengl",
-        "pc-port",
-        "retrogaming",
-        "sdl2"
-      ],
-      "visual": "default",
-      "curated_index": 0,
       "first_seen_at": "2026-10-19T14:39:16Z"
     },
     {
@@ -35640,6 +36000,51 @@
       "first_seen_at": "2026-10-16T22:04:52Z"
     },
     {
+      "id": "TeamHypersomnia/Hypersomnia",
+      "full_name": "TeamHypersomnia/Hypersomnia",
+      "owner": "TeamHypersomnia",
+      "name": "Hypersomnia",
+      "html_url": "https://github.com/TeamHypersomnia/Hypersomnia",
+      "cover": "https://opengraph.githubassets.com/1/TeamHypersomnia/Hypersomnia",
+      "description": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱",
+      "editor_note": "",
+      "stars": 1732,
+      "language": "C++",
+      "license": "AGPL-3.0",
+      "updated_at": "2026-11-22T08:12:31Z",
+      "category": "编辑器",
+      "tags": [
+        "2d game",
+        "2d shooter",
+        "browser game"
+      ],
+      "topics": [
+        "2d-game",
+        "2d-shooter",
+        "browser-game",
+        "cpp",
+        "editor",
+        "free-software",
+        "game",
+        "game-development",
+        "gamedev",
+        "indie-game",
+        "multiplayer",
+        "multiplayer-game",
+        "pixel-art",
+        "pixelart",
+        "pixelart-game",
+        "shooter",
+        "shooter-game",
+        "top-down-game",
+        "top-down-shooter",
+        "topdown-shooter"
+      ],
+      "visual": "default",
+      "curated_index": 2,
+      "first_seen_at": "2026-10-16T17:23:18Z"
+    },
+    {
       "id": "binary-knight/usurper-reborn",
       "full_name": "binary-knight/usurper-reborn",
       "owner": "binary-knight",
@@ -35728,51 +36133,6 @@
       ],
       "visual": "default",
       "curated_index": 4,
-      "first_seen_at": "2026-10-16T17:23:18Z"
-    },
-    {
-      "id": "TeamHypersomnia/Hypersomnia",
-      "full_name": "TeamHypersomnia/Hypersomnia",
-      "owner": "TeamHypersomnia",
-      "name": "Hypersomnia",
-      "html_url": "https://github.com/TeamHypersomnia/Hypersomnia",
-      "cover": "https://opengraph.githubassets.com/1/TeamHypersomnia/Hypersomnia",
-      "description": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱",
-      "editor_note": "",
-      "stars": 1734,
-      "language": "C++",
-      "license": "AGPL-3.0",
-      "updated_at": "2026-11-15T18:41:00Z",
-      "category": "编辑器",
-      "tags": [
-        "2d game",
-        "2d shooter",
-        "browser game"
-      ],
-      "topics": [
-        "2d-game",
-        "2d-shooter",
-        "browser-game",
-        "cpp",
-        "editor",
-        "free-software",
-        "game",
-        "game-development",
-        "gamedev",
-        "indie-game",
-        "multiplayer",
-        "multiplayer-game",
-        "pixel-art",
-        "pixelart",
-        "pixelart-game",
-        "shooter",
-        "shooter-game",
-        "top-down-game",
-        "top-down-shooter",
-        "topdown-shooter"
-      ],
-      "visual": "default",
-      "curated_index": 2,
       "first_seen_at": "2026-10-16T17:23:18Z"
     },
     {
@@ -38141,6 +38501,37 @@
       "first_seen_at": "2026-10-14T22:17:09Z"
     },
     {
+      "id": "tsoding/koil",
+      "full_name": "tsoding/koil",
+      "owner": "tsoding",
+      "name": "koil",
+      "html_url": "https://github.com/tsoding/koil",
+      "cover": "https://opengraph.githubassets.com/1/tsoding/koil",
+      "description": "Online Multiplayer Browser Game with Old-School Raycasting Graphics.",
+      "editor_note": "",
+      "stars": 380,
+      "language": "C++",
+      "license": "MIT",
+      "updated_at": "2026-11-19T23:17:47Z",
+      "category": "游戏",
+      "tags": [
+        "doom",
+        "game",
+        "multiplayer game"
+      ],
+      "topics": [
+        "doom",
+        "game",
+        "multiplayer-game",
+        "raycasting",
+        "typescript",
+        "vanilla-js"
+      ],
+      "visual": "default",
+      "curated_index": 6,
+      "first_seen_at": "2026-10-14T22:17:09Z"
+    },
+    {
       "id": "fgsfds/BuildLauncher",
       "full_name": "fgsfds/BuildLauncher",
       "owner": "fgsfds",
@@ -38197,37 +38588,6 @@
       ],
       "visual": "default",
       "curated_index": 1,
-      "first_seen_at": "2026-10-14T22:17:09Z"
-    },
-    {
-      "id": "tsoding/koil",
-      "full_name": "tsoding/koil",
-      "owner": "tsoding",
-      "name": "koil",
-      "html_url": "https://github.com/tsoding/koil",
-      "cover": "https://opengraph.githubassets.com/1/tsoding/koil",
-      "description": "Online Multiplayer Browser Game with Old-School Raycasting Graphics.",
-      "editor_note": "",
-      "stars": 382,
-      "language": "C++",
-      "license": "MIT",
-      "updated_at": "2026-11-10T09:48:35Z",
-      "category": "游戏",
-      "tags": [
-        "doom",
-        "game",
-        "multiplayer game"
-      ],
-      "topics": [
-        "doom",
-        "game",
-        "multiplayer-game",
-        "raycasting",
-        "typescript",
-        "vanilla-js"
-      ],
-      "visual": "default",
-      "curated_index": 6,
       "first_seen_at": "2026-10-14T22:17:09Z"
     },
     {
@@ -38490,6 +38850,48 @@
       "first_seen_at": "2026-10-14T18:00:10Z"
     },
     {
+      "id": "johanberntsson/ozmoo",
+      "full_name": "johanberntsson/ozmoo",
+      "owner": "johanberntsson",
+      "name": "ozmoo",
+      "html_url": "https://github.com/johanberntsson/ozmoo",
+      "cover": "https://opengraph.githubassets.com/1/johanberntsson/ozmoo",
+      "description": "A Z-machine interpreter for the Commodore 64 and similar computers",
+      "editor_note": "",
+      "stars": 139,
+      "language": "Assembly",
+      "license": "GPL-2.0",
+      "updated_at": "2026-11-19T18:21:17Z",
+      "category": "游戏",
+      "tags": [
+        "c128",
+        "c64",
+        "commander x16"
+      ],
+      "topics": [
+        "c128",
+        "c64",
+        "commander-x16",
+        "commodore",
+        "infocom",
+        "interpreter",
+        "mega65",
+        "plus4",
+        "ram-expansion-unit",
+        "retrocomputing",
+        "retrogaming",
+        "reu",
+        "terp",
+        "text-adventure",
+        "x16",
+        "zcode",
+        "zmachine"
+      ],
+      "visual": "default",
+      "curated_index": 6,
+      "first_seen_at": "2026-10-14T18:00:10Z"
+    },
+    {
       "id": "markmoxon/c64-elite-flicker-free",
       "full_name": "markmoxon/c64-elite-flicker-free",
       "owner": "markmoxon",
@@ -38630,48 +39032,6 @@
       ],
       "visual": "default",
       "curated_index": 8,
-      "first_seen_at": "2026-10-14T18:00:10Z"
-    },
-    {
-      "id": "johanberntsson/ozmoo",
-      "full_name": "johanberntsson/ozmoo",
-      "owner": "johanberntsson",
-      "name": "ozmoo",
-      "html_url": "https://github.com/johanberntsson/ozmoo",
-      "cover": "https://opengraph.githubassets.com/1/johanberntsson/ozmoo",
-      "description": "A Z-machine interpreter for the Commodore 64 and similar computers",
-      "editor_note": "",
-      "stars": 138,
-      "language": "Assembly",
-      "license": "GPL-2.0",
-      "updated_at": "2026-11-08T10:02:05Z",
-      "category": "游戏",
-      "tags": [
-        "c128",
-        "c64",
-        "commander x16"
-      ],
-      "topics": [
-        "c128",
-        "c64",
-        "commander-x16",
-        "commodore",
-        "infocom",
-        "interpreter",
-        "mega65",
-        "plus4",
-        "ram-expansion-unit",
-        "retrocomputing",
-        "retrogaming",
-        "reu",
-        "terp",
-        "text-adventure",
-        "x16",
-        "zcode",
-        "zmachine"
-      ],
-      "visual": "default",
-      "curated_index": 6,
       "first_seen_at": "2026-10-14T18:00:10Z"
     },
     {
@@ -42036,6 +42396,40 @@
       "first_seen_at": "2026-10-11T07:10:14Z"
     },
     {
+      "id": "johanberntsson/PunyInform",
+      "full_name": "johanberntsson/PunyInform",
+      "owner": "johanberntsson",
+      "name": "PunyInform",
+      "html_url": "https://github.com/johanberntsson/PunyInform",
+      "cover": "https://opengraph.githubassets.com/1/johanberntsson/PunyInform",
+      "description": "A fast and compact library for writing text adventure games for the Z-machine running on 8-bit computers as well as other platforms.",
+      "editor_note": "",
+      "stars": 204,
+      "language": "C",
+      "license": "MIT",
+      "updated_at": "2026-11-22T07:05:01Z",
+      "category": "游戏",
+      "tags": [
+        "development environment",
+        "infocom",
+        "inform6"
+      ],
+      "topics": [
+        "development-environment",
+        "infocom",
+        "inform6",
+        "punyinform",
+        "retrocomputing",
+        "retrogaming",
+        "text-adventure",
+        "zcode",
+        "zmachine"
+      ],
+      "visual": "default",
+      "curated_index": 0,
+      "first_seen_at": "2026-10-10T22:29:38Z"
+    },
+    {
       "id": "alekmaul/pvsneslib",
       "full_name": "alekmaul/pvsneslib",
       "owner": "alekmaul",
@@ -42102,6 +42496,50 @@
       "first_seen_at": "2026-10-10T22:29:38Z"
     },
     {
+      "id": "unbreached/CGTerm-3.0",
+      "full_name": "unbreached/CGTerm-3.0",
+      "owner": "unbreached",
+      "name": "CGTerm-3.0",
+      "html_url": "https://github.com/unbreached/CGTerm-3.0",
+      "cover": "https://opengraph.githubassets.com/1/unbreached/CGTerm-3.0",
+      "description": "C64 BBS terminal, Genesis Project scene edition of MagerValp's CGTerm. SDL2, PETSCII, Punter/XMODEM/Rainbow, D64/D71/D81 disk images, demoscene splash and modem simulator. macOS / Linux / Windows.",
+      "editor_note": "",
+      "stars": 8,
+      "language": "C",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-16T15:46:28Z",
+      "category": "模拟器",
+      "tags": [
+        "8bit",
+        "bbs",
+        "c64"
+      ],
+      "topics": [
+        "8bit",
+        "bbs",
+        "c64",
+        "cgterm",
+        "commodore",
+        "commodore-64",
+        "d64",
+        "demoscene",
+        "genesis-project",
+        "magervalp",
+        "petscii",
+        "punter",
+        "retro",
+        "retrocomputing",
+        "scene",
+        "sdl2",
+        "terminal",
+        "terminal-emulator",
+        "xmodem"
+      ],
+      "visual": "default",
+      "curated_index": 1,
+      "first_seen_at": "2026-10-10T22:29:38Z"
+    },
+    {
       "id": "kaillerareborn/kaillerareborn.github.io",
       "full_name": "kaillerareborn/kaillerareborn.github.io",
       "owner": "kaillerareborn",
@@ -42144,40 +42582,6 @@
       "first_seen_at": "2026-10-10T22:29:38Z"
     },
     {
-      "id": "johanberntsson/PunyInform",
-      "full_name": "johanberntsson/PunyInform",
-      "owner": "johanberntsson",
-      "name": "PunyInform",
-      "html_url": "https://github.com/johanberntsson/PunyInform",
-      "cover": "https://opengraph.githubassets.com/1/johanberntsson/PunyInform",
-      "description": "A fast and compact library for writing text adventure games for the Z-machine running on 8-bit computers as well as other platforms.",
-      "editor_note": "",
-      "stars": 202,
-      "language": "C",
-      "license": "MIT",
-      "updated_at": "2026-11-10T09:02:43Z",
-      "category": "游戏",
-      "tags": [
-        "development environment",
-        "infocom",
-        "inform6"
-      ],
-      "topics": [
-        "development-environment",
-        "infocom",
-        "inform6",
-        "punyinform",
-        "retrocomputing",
-        "retrogaming",
-        "text-adventure",
-        "zcode",
-        "zmachine"
-      ],
-      "visual": "default",
-      "curated_index": 0,
-      "first_seen_at": "2026-10-10T22:29:38Z"
-    },
-    {
       "id": "markmoxon/aviator-source-code-bbc-micro",
       "full_name": "markmoxon/aviator-source-code-bbc-micro",
       "owner": "markmoxon",
@@ -42208,50 +42612,6 @@
       ],
       "visual": "default",
       "curated_index": 9,
-      "first_seen_at": "2026-10-10T22:29:38Z"
-    },
-    {
-      "id": "unbreached/CGTerm-3.0",
-      "full_name": "unbreached/CGTerm-3.0",
-      "owner": "unbreached",
-      "name": "CGTerm-3.0",
-      "html_url": "https://github.com/unbreached/CGTerm-3.0",
-      "cover": "https://opengraph.githubassets.com/1/unbreached/CGTerm-3.0",
-      "description": "C64 BBS terminal, Genesis Project scene edition of MagerValp's CGTerm. SDL2, PETSCII, Punter/XMODEM/Rainbow, D64/D71/D81 disk images, demoscene splash and modem simulator. macOS / Linux / Windows.",
-      "editor_note": "",
-      "stars": 7,
-      "language": "C",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-08T00:10:55Z",
-      "category": "模拟器",
-      "tags": [
-        "8bit",
-        "bbs",
-        "c64"
-      ],
-      "topics": [
-        "8bit",
-        "bbs",
-        "c64",
-        "cgterm",
-        "commodore",
-        "commodore-64",
-        "d64",
-        "demoscene",
-        "genesis-project",
-        "magervalp",
-        "petscii",
-        "punter",
-        "retro",
-        "retrocomputing",
-        "scene",
-        "sdl2",
-        "terminal",
-        "terminal-emulator",
-        "xmodem"
-      ],
-      "visual": "default",
-      "curated_index": 1,
       "first_seen_at": "2026-10-10T22:29:38Z"
     },
     {
@@ -42433,6 +42793,39 @@
       "first_seen_at": "2026-10-10T13:38:17Z"
     },
     {
+      "id": "markmoxon/elite-source-code-commodore-64",
+      "full_name": "markmoxon/elite-source-code-commodore-64",
+      "owner": "markmoxon",
+      "name": "elite-source-code-commodore-64",
+      "html_url": "https://github.com/markmoxon/elite-source-code-commodore-64",
+      "cover": "https://opengraph.githubassets.com/1/markmoxon/elite-source-code-commodore-64",
+      "description": "Fully documented source code for the classic game Elite on the Commodore 64",
+      "editor_note": "",
+      "stars": 479,
+      "language": "Assembly",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-19T23:23:24Z",
+      "category": "游戏",
+      "tags": [
+        "6502",
+        "6502 assembly",
+        "commodore"
+      ],
+      "topics": [
+        "6502",
+        "6502-assembly",
+        "commodore",
+        "commodore-64",
+        "commodore64",
+        "elite",
+        "retrocomputing",
+        "retrogaming"
+      ],
+      "visual": "default",
+      "curated_index": 0,
+      "first_seen_at": "2026-10-10T13:38:17Z"
+    },
+    {
       "id": "libretro/virtualjaguar-libretro",
       "full_name": "libretro/virtualjaguar-libretro",
       "owner": "libretro",
@@ -42517,39 +42910,6 @@
       "first_seen_at": "2026-10-10T13:38:17Z"
     },
     {
-      "id": "markmoxon/elite-source-code-commodore-64",
-      "full_name": "markmoxon/elite-source-code-commodore-64",
-      "owner": "markmoxon",
-      "name": "elite-source-code-commodore-64",
-      "html_url": "https://github.com/markmoxon/elite-source-code-commodore-64",
-      "cover": "https://opengraph.githubassets.com/1/markmoxon/elite-source-code-commodore-64",
-      "description": "Fully documented source code for the classic game Elite on the Commodore 64",
-      "editor_note": "",
-      "stars": 479,
-      "language": "Assembly",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-15T10:34:06Z",
-      "category": "游戏",
-      "tags": [
-        "6502",
-        "6502 assembly",
-        "commodore"
-      ],
-      "topics": [
-        "6502",
-        "6502-assembly",
-        "commodore",
-        "commodore-64",
-        "commodore64",
-        "elite",
-        "retrocomputing",
-        "retrogaming"
-      ],
-      "visual": "default",
-      "curated_index": 0,
-      "first_seen_at": "2026-10-10T13:38:17Z"
-    },
-    {
       "id": "8bitworkshop/8bitworkshop",
       "full_name": "8bitworkshop/8bitworkshop",
       "owner": "8bitworkshop",
@@ -42558,10 +42918,10 @@
       "cover": "https://opengraph.githubassets.com/1/8bitworkshop/8bitworkshop",
       "description": "web-based IDE for 8-bit programming and Verilog development",
       "editor_note": "",
-      "stars": 594,
+      "stars": 595,
       "language": "TypeScript",
       "license": "GPL-3.0",
-      "updated_at": "2026-11-12T10:32:11Z",
+      "updated_at": "2026-11-18T20:09:05Z",
       "category": "工具",
       "tags": [
         "6502",
@@ -44184,10 +44544,10 @@
       "cover": "https://opengraph.githubassets.com/1/steffest/BassoonTracker",
       "description": "Webbased old-school Amiga music tracker in plain old javascript - Plays and edits Amiga Mod files and FastTracker XM files",
       "editor_note": "",
-      "stars": 1174,
+      "stars": 1173,
       "language": "JavaScript",
       "license": "MIT",
-      "updated_at": "2026-11-14T17:15:14Z",
+      "updated_at": "2026-11-19T20:17:58Z",
       "category": "工具",
       "tags": [
         "amiga",
@@ -45629,6 +45989,42 @@
       "first_seen_at": "2026-10-07T23:35:06Z"
     },
     {
+      "id": "markmoxon/elite-source-code-nes",
+      "full_name": "markmoxon/elite-source-code-nes",
+      "owner": "markmoxon",
+      "name": "elite-source-code-nes",
+      "html_url": "https://github.com/markmoxon/elite-source-code-nes",
+      "cover": "https://opengraph.githubassets.com/1/markmoxon/elite-source-code-nes",
+      "description": "Fully documented source code for the classic game Elite on the Nintendo Entertainment System (NES)",
+      "editor_note": "",
+      "stars": 414,
+      "language": "Assembly",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-19T22:55:18Z",
+      "category": "游戏",
+      "tags": [
+        "6502",
+        "6502 assembly",
+        "acornsoft"
+      ],
+      "topics": [
+        "6502",
+        "6502-assembly",
+        "acornsoft",
+        "bbc",
+        "bbc-micro",
+        "bbcmicro",
+        "elite",
+        "nes",
+        "nintendo-nes",
+        "retrocomputing",
+        "retrogaming"
+      ],
+      "visual": "default",
+      "curated_index": 4,
+      "first_seen_at": "2026-10-07T14:28:51Z"
+    },
+    {
       "id": "Fabrizio-Caruso/CROSS-LIB",
       "full_name": "Fabrizio-Caruso/CROSS-LIB",
       "owner": "Fabrizio-Caruso",
@@ -45670,42 +46066,6 @@
       ],
       "visual": "default",
       "curated_index": 0,
-      "first_seen_at": "2026-10-07T14:28:51Z"
-    },
-    {
-      "id": "markmoxon/elite-source-code-nes",
-      "full_name": "markmoxon/elite-source-code-nes",
-      "owner": "markmoxon",
-      "name": "elite-source-code-nes",
-      "html_url": "https://github.com/markmoxon/elite-source-code-nes",
-      "cover": "https://opengraph.githubassets.com/1/markmoxon/elite-source-code-nes",
-      "description": "Fully documented source code for the classic game Elite on the Nintendo Entertainment System (NES)",
-      "editor_note": "",
-      "stars": 416,
-      "language": "Assembly",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-14T20:39:42Z",
-      "category": "游戏",
-      "tags": [
-        "6502",
-        "6502 assembly",
-        "acornsoft"
-      ],
-      "topics": [
-        "6502",
-        "6502-assembly",
-        "acornsoft",
-        "bbc",
-        "bbc-micro",
-        "bbcmicro",
-        "elite",
-        "nes",
-        "nintendo-nes",
-        "retrocomputing",
-        "retrogaming"
-      ],
-      "visual": "default",
-      "curated_index": 4,
       "first_seen_at": "2026-10-07T14:28:51Z"
     },
     {
@@ -47864,6 +48224,43 @@
       "first_seen_at": "2026-10-06T00:47:33Z"
     },
     {
+      "id": "mausimus/ShaderGlass",
+      "full_name": "mausimus/ShaderGlass",
+      "owner": "mausimus",
+      "name": "ShaderGlass",
+      "html_url": "https://github.com/mausimus/ShaderGlass",
+      "cover": "https://opengraph.githubassets.com/1/mausimus/ShaderGlass",
+      "description": "Overlay for running GPU shaders on top of Windows desktop and Wine",
+      "editor_note": "",
+      "stars": 4411,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-22T17:53:41Z",
+      "category": "模拟器",
+      "tags": [
+        "crt",
+        "crt monitor",
+        "directx"
+      ],
+      "topics": [
+        "crt",
+        "crt-monitor",
+        "directx",
+        "libretro",
+        "overlay",
+        "retro",
+        "retroarch",
+        "retrogaming",
+        "shader",
+        "shaders",
+        "slang",
+        "windows"
+      ],
+      "visual": "default",
+      "curated_index": 4,
+      "first_seen_at": "2026-10-05T15:59:26Z"
+    },
+    {
       "id": "gyrovorbis/libevmu",
       "full_name": "gyrovorbis/libevmu",
       "owner": "gyrovorbis",
@@ -47898,43 +48295,6 @@
       ],
       "visual": "default",
       "curated_index": 7,
-      "first_seen_at": "2026-10-05T15:59:26Z"
-    },
-    {
-      "id": "mausimus/ShaderGlass",
-      "full_name": "mausimus/ShaderGlass",
-      "owner": "mausimus",
-      "name": "ShaderGlass",
-      "html_url": "https://github.com/mausimus/ShaderGlass",
-      "cover": "https://opengraph.githubassets.com/1/mausimus/ShaderGlass",
-      "description": "Overlay for running GPU shaders on top of Windows desktop and Wine",
-      "editor_note": "",
-      "stars": 4401,
-      "language": "C++",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-17T16:03:23Z",
-      "category": "模拟器",
-      "tags": [
-        "crt",
-        "crt monitor",
-        "directx"
-      ],
-      "topics": [
-        "crt",
-        "crt-monitor",
-        "directx",
-        "libretro",
-        "overlay",
-        "retro",
-        "retroarch",
-        "retrogaming",
-        "shader",
-        "shaders",
-        "slang",
-        "windows"
-      ],
-      "visual": "default",
-      "curated_index": 4,
       "first_seen_at": "2026-10-05T15:59:26Z"
     },
     {
@@ -49434,6 +49794,49 @@
       "first_seen_at": "2026-10-04T13:11:03Z"
     },
     {
+      "id": "arianrhodsandlot/retroassembly",
+      "full_name": "arianrhodsandlot/retroassembly",
+      "owner": "arianrhodsandlot",
+      "name": "retroassembly",
+      "html_url": "https://github.com/arianrhodsandlot/retroassembly",
+      "cover": "https://opengraph.githubassets.com/1/arianrhodsandlot/retroassembly",
+      "description": "The personal retro game collection cabinet in your browser. Join us on Discord https://discord.gg/gwaKRAYG6t",
+      "editor_note": "",
+      "stars": 1166,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-11-20T08:14:16Z",
+      "category": "模拟器",
+      "tags": [
+        "atari",
+        "atari2600",
+        "emulator"
+      ],
+      "topics": [
+        "atari",
+        "atari2600",
+        "emulator",
+        "gb",
+        "gba",
+        "gbc",
+        "megadrive",
+        "nes",
+        "nintendo",
+        "pwa",
+        "retroarch",
+        "retroarch-wasm",
+        "retroarch-web",
+        "retrogaming",
+        "sega",
+        "snes",
+        "virtualboy",
+        "webassembly"
+      ],
+      "visual": "default",
+      "curated_index": 1,
+      "first_seen_at": "2026-10-04T13:11:03Z"
+    },
+    {
       "id": "jevonlipsey/pico-ios",
       "full_name": "jevonlipsey/pico-ios",
       "owner": "jevonlipsey",
@@ -49472,49 +49875,6 @@
       ],
       "visual": "default",
       "curated_index": 9,
-      "first_seen_at": "2026-10-04T13:11:03Z"
-    },
-    {
-      "id": "arianrhodsandlot/retroassembly",
-      "full_name": "arianrhodsandlot/retroassembly",
-      "owner": "arianrhodsandlot",
-      "name": "retroassembly",
-      "html_url": "https://github.com/arianrhodsandlot/retroassembly",
-      "cover": "https://opengraph.githubassets.com/1/arianrhodsandlot/retroassembly",
-      "description": "The personal retro game collection cabinet in your browser. Join us on Discord https://discord.gg/gwaKRAYG6t",
-      "editor_note": "",
-      "stars": 1170,
-      "language": "TypeScript",
-      "license": "MIT",
-      "updated_at": "2026-11-17T02:05:36Z",
-      "category": "模拟器",
-      "tags": [
-        "atari",
-        "atari2600",
-        "emulator"
-      ],
-      "topics": [
-        "atari",
-        "atari2600",
-        "emulator",
-        "gb",
-        "gba",
-        "gbc",
-        "megadrive",
-        "nes",
-        "nintendo",
-        "pwa",
-        "retroarch",
-        "retroarch-wasm",
-        "retroarch-web",
-        "retrogaming",
-        "sega",
-        "snes",
-        "virtualboy",
-        "webassembly"
-      ],
-      "visual": "default",
-      "curated_index": 1,
       "first_seen_at": "2026-10-04T13:11:03Z"
     },
     {
@@ -49802,6 +50162,35 @@
       "first_seen_at": "2026-10-04T13:11:03Z"
     },
     {
+      "id": "RetroPie/RetroPie-Setup",
+      "full_name": "RetroPie/RetroPie-Setup",
+      "owner": "RetroPie",
+      "name": "RetroPie-Setup",
+      "html_url": "https://github.com/RetroPie/RetroPie-Setup",
+      "cover": "https://opengraph.githubassets.com/1/RetroPie/RetroPie-Setup",
+      "description": "Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and various cores",
+      "editor_note": "",
+      "stars": 10461,
+      "language": "Shell",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-22T00:16:55Z",
+      "category": "模拟器",
+      "tags": [
+        "emulation",
+        "pi",
+        "raspberry pi"
+      ],
+      "topics": [
+        "emulation",
+        "pi",
+        "raspberry-pi",
+        "retrogaming"
+      ],
+      "visual": "default",
+      "curated_index": 1,
+      "first_seen_at": "2026-10-04T02:52:28Z"
+    },
+    {
       "id": "nxengine/nxengine-evo",
       "full_name": "nxengine/nxengine-evo",
       "owner": "nxengine",
@@ -49946,35 +50335,6 @@
       ],
       "visual": "default",
       "curated_index": 7,
-      "first_seen_at": "2026-10-04T02:52:28Z"
-    },
-    {
-      "id": "RetroPie/RetroPie-Setup",
-      "full_name": "RetroPie/RetroPie-Setup",
-      "owner": "RetroPie",
-      "name": "RetroPie-Setup",
-      "html_url": "https://github.com/RetroPie/RetroPie-Setup",
-      "cover": "https://opengraph.githubassets.com/1/RetroPie/RetroPie-Setup",
-      "description": "Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and various cores",
-      "editor_note": "",
-      "stars": 10460,
-      "language": "Shell",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-20T17:22:35Z",
-      "category": "模拟器",
-      "tags": [
-        "emulation",
-        "pi",
-        "raspberry pi"
-      ],
-      "topics": [
-        "emulation",
-        "pi",
-        "raspberry-pi",
-        "retrogaming"
-      ],
-      "visual": "default",
-      "curated_index": 1,
       "first_seen_at": "2026-10-04T02:52:28Z"
     },
     {
@@ -50163,6 +50523,35 @@
       "first_seen_at": "2026-10-04T02:52:28Z"
     },
     {
+      "id": "scummvm/scummvm",
+      "full_name": "scummvm/scummvm",
+      "owner": "scummvm",
+      "name": "scummvm",
+      "html_url": "https://github.com/scummvm/scummvm",
+      "cover": "https://opengraph.githubassets.com/1/scummvm/scummvm",
+      "description": "ScummVM main repository",
+      "editor_note": "一只很聪明的时间机器：让经典图形冒险游戏在现代系统里保留原本的气质。",
+      "stars": 2899,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-22T19:40:19Z",
+      "category": "模拟器",
+      "tags": [
+        "冒险游戏",
+        "引擎合集",
+        "多平台"
+      ],
+      "topics": [
+        "adventure-engine",
+        "adventure-games",
+        "multiplatform",
+        "rpg-engine"
+      ],
+      "visual": "scumm",
+      "curated_index": 1,
+      "first_seen_at": "2026-10-04T02:50:58Z"
+    },
+    {
       "id": "OpenMW/openmw",
       "full_name": "OpenMW/openmw",
       "owner": "OpenMW",
@@ -50171,10 +50560,10 @@
       "cover": "https://opengraph.githubassets.com/1/OpenMW/openmw",
       "description": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
       "editor_note": "让一块经典 RPG 开放世界在现代硬件上继续生长，保留探索感与手工地图的尺度。",
-      "stars": 6775,
+      "stars": 6778,
       "language": "C++",
       "license": "GPL-3.0",
-      "updated_at": "2026-11-22T06:58:49Z",
+      "updated_at": "2026-11-22T19:39:09Z",
       "category": "游戏",
       "tags": [
         "RPG",
@@ -50195,35 +50584,6 @@
       "first_seen_at": "2026-10-04T02:50:58Z"
     },
     {
-      "id": "scummvm/scummvm",
-      "full_name": "scummvm/scummvm",
-      "owner": "scummvm",
-      "name": "scummvm",
-      "html_url": "https://github.com/scummvm/scummvm",
-      "cover": "https://opengraph.githubassets.com/1/scummvm/scummvm",
-      "description": "ScummVM main repository",
-      "editor_note": "一只很聪明的时间机器：让经典图形冒险游戏在现代系统里保留原本的气质。",
-      "stars": 2900,
-      "language": "C++",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-22T04:28:08Z",
-      "category": "模拟器",
-      "tags": [
-        "冒险游戏",
-        "引擎合集",
-        "多平台"
-      ],
-      "topics": [
-        "adventure-engine",
-        "adventure-games",
-        "multiplatform",
-        "rpg-engine"
-      ],
-      "visual": "scumm",
-      "curated_index": 1,
-      "first_seen_at": "2026-10-04T02:50:58Z"
-    },
-    {
       "id": "mapeditor/tiled",
       "full_name": "mapeditor/tiled",
       "owner": "mapeditor",
@@ -50232,10 +50592,10 @@
       "cover": "https://opengraph.githubassets.com/1/mapeditor/tiled",
       "description": "Flexible level editor",
       "editor_note": "把地图、碰撞和关卡逻辑铺在一张熟悉的瓦片纸上，适合认真做一款 2D 游戏。",
-      "stars": 13084,
+      "stars": 13085,
       "language": "C++",
       "license": "NOASSERTION",
-      "updated_at": "2026-11-21T21:34:33Z",
+      "updated_at": "2026-11-22T16:35:40Z",
       "category": "编辑器",
       "tags": [
         "地图编辑",
@@ -50260,6 +50620,51 @@
       ],
       "visual": "transport",
       "curated_index": 2,
+      "first_seen_at": "2026-10-04T02:50:58Z"
+    },
+    {
+      "id": "EasyRPG/Player",
+      "full_name": "EasyRPG/Player",
+      "owner": "EasyRPG",
+      "name": "Player",
+      "html_url": "https://github.com/EasyRPG/Player",
+      "cover": "https://opengraph.githubassets.com/1/EasyRPG/Player",
+      "description": "RPG Maker 2000/2003 and EasyRPG games interpreter",
+      "editor_note": "让 RPG Maker 2000/2003 时代的地图、对白和存档，在今天的设备上继续旅行。",
+      "stars": 1269,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-22T08:42:32Z",
+      "category": "游戏",
+      "tags": [
+        "RPG Maker",
+        "剧情游戏",
+        "跨平台"
+      ],
+      "topics": [
+        "3ds-homebrew",
+        "cross-platform",
+        "game-2d",
+        "game-development",
+        "game-engine",
+        "game-interpreter",
+        "psvita",
+        "rm2k",
+        "rm2k3",
+        "rpg-engine",
+        "rpg-maker",
+        "rpg-maker-2000",
+        "rpg-maker-2003",
+        "rpg-maker-2k",
+        "rpg-maker-2k3",
+        "rpgmaker",
+        "rpgmaker2000",
+        "rpgmaker2003",
+        "switch-homebrew",
+        "wii-homebrew"
+      ],
+      "visual": "rpg",
+      "curated_index": 5,
       "first_seen_at": "2026-10-04T02:50:58Z"
     },
     {
@@ -50375,51 +50780,6 @@
       "first_seen_at": "2026-10-04T02:50:58Z"
     },
     {
-      "id": "EasyRPG/Player",
-      "full_name": "EasyRPG/Player",
-      "owner": "EasyRPG",
-      "name": "Player",
-      "html_url": "https://github.com/EasyRPG/Player",
-      "cover": "https://opengraph.githubassets.com/1/EasyRPG/Player",
-      "description": "RPG Maker 2000/2003 and EasyRPG games interpreter",
-      "editor_note": "让 RPG Maker 2000/2003 时代的地图、对白和存档，在今天的设备上继续旅行。",
-      "stars": 1268,
-      "language": "C++",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-21T01:23:11Z",
-      "category": "游戏",
-      "tags": [
-        "RPG Maker",
-        "剧情游戏",
-        "跨平台"
-      ],
-      "topics": [
-        "3ds-homebrew",
-        "cross-platform",
-        "game-2d",
-        "game-development",
-        "game-engine",
-        "game-interpreter",
-        "psvita",
-        "rm2k",
-        "rm2k3",
-        "rpg-engine",
-        "rpg-maker",
-        "rpg-maker-2000",
-        "rpg-maker-2003",
-        "rpg-maker-2k",
-        "rpg-maker-2k3",
-        "rpgmaker",
-        "rpgmaker2000",
-        "rpgmaker2003",
-        "switch-homebrew",
-        "wii-homebrew"
-      ],
-      "visual": "rpg",
-      "curated_index": 5,
-      "first_seen_at": "2026-10-04T02:50:58Z"
-    },
-    {
       "id": "cxong/cdogs-sdl",
       "full_name": "cxong/cdogs-sdl",
       "owner": "cxong",
@@ -50522,6 +50882,34 @@
       "first_seen_at": "2026-10-04T02:50:58Z"
     },
     {
+      "id": "libretro/RetroArch",
+      "full_name": "libretro/RetroArch",
+      "owner": "libretro",
+      "name": "RetroArch",
+      "html_url": "https://github.com/libretro/RetroArch",
+      "cover": "https://opengraph.githubassets.com/1/libretro/RetroArch",
+      "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
+      "editor_note": "一套把不同主机模拟核心收进同一个前端的复古游戏工作台。",
+      "stars": 14677,
+      "language": "C",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-22T20:18:27Z",
+      "category": "模拟器",
+      "tags": [
+        "多平台",
+        "模拟核心",
+        "手柄"
+      ],
+      "topics": [
+        "c",
+        "libretro",
+        "retroarch"
+      ],
+      "visual": "pc",
+      "curated_index": 8,
+      "first_seen_at": "2026-10-03T20:17:43Z"
+    },
+    {
       "id": "LibreSprite/LibreSprite",
       "full_name": "LibreSprite/LibreSprite",
       "owner": "LibreSprite",
@@ -50530,10 +50918,10 @@
       "cover": "https://opengraph.githubassets.com/1/LibreSprite/LibreSprite",
       "description": "Animated sprite editor & pixel art tool -- Fork of the last GPLv2 commit of Aseprite",
       "editor_note": "一款坚持像素边缘的精灵编辑器，适合给下一款小小的 2D 游戏准备主角。",
-      "stars": 8835,
+      "stars": 8839,
       "language": "C++",
       "license": "GPL-2.0",
-      "updated_at": "2026-11-22T06:40:15Z",
+      "updated_at": "2026-11-22T19:51:31Z",
       "category": "编辑器",
       "tags": [
         "Sprite",
@@ -50555,6 +50943,36 @@
       "first_seen_at": "2026-10-03T20:17:43Z"
     },
     {
+      "id": "OpenTTD/OpenTTD",
+      "full_name": "OpenTTD/OpenTTD",
+      "owner": "OpenTTD",
+      "name": "OpenTTD",
+      "html_url": "https://github.com/OpenTTD/OpenTTD",
+      "cover": "https://opengraph.githubassets.com/1/OpenTTD/OpenTTD",
+      "description": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
+      "editor_note": "铁路、公路、港口和那种一开局就停不下来的运输帝国。复古等距视角依旧很有魔力。",
+      "stars": 8526,
+      "language": "C++",
+      "license": "NOASSERTION",
+      "updated_at": "2026-11-22T19:25:53Z",
+      "category": "游戏",
+      "tags": [
+        "运输模拟",
+        "等距视角",
+        "沙盒"
+      ],
+      "topics": [
+        "game",
+        "isometric",
+        "openttd",
+        "sandbox",
+        "simulation"
+      ],
+      "visual": "transport",
+      "curated_index": 9,
+      "first_seen_at": "2026-10-03T20:17:43Z"
+    },
+    {
       "id": "copy/v86",
       "full_name": "copy/v86",
       "owner": "copy",
@@ -50563,10 +50981,10 @@
       "cover": "https://opengraph.githubassets.com/1/copy/v86",
       "description": "x86 PC emulator and x86-to-wasm JIT, running in the browser",
       "editor_note": "直接在浏览器里启动一台 x86 电脑。像把整台旧 PC 折成一张网页，再塞进书签。",
-      "stars": 23724,
+      "stars": 23725,
       "language": "JavaScript",
       "license": "BSD-2-Clause",
-      "updated_at": "2026-11-22T05:57:04Z",
+      "updated_at": "2026-11-22T19:02:26Z",
       "category": "模拟器",
       "tags": [
         "浏览器",
@@ -50592,10 +51010,10 @@
       "cover": "https://opengraph.githubassets.com/1/Orama-Interactive/Pixelorama",
       "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
       "editor_note": "像素画、精灵、瓦片和动画，一把把旧游戏的视觉零件重新拼起来。",
-      "stars": 11167,
+      "stars": 11174,
       "language": "GDScript",
       "license": "MIT",
-      "updated_at": "2026-11-22T04:57:56Z",
+      "updated_at": "2026-11-22T18:37:28Z",
       "category": "编辑器",
       "tags": [
         "像素绘画",
@@ -50629,33 +51047,46 @@
       "first_seen_at": "2026-10-03T20:17:43Z"
     },
     {
-      "id": "OpenTTD/OpenTTD",
-      "full_name": "OpenTTD/OpenTTD",
-      "owner": "OpenTTD",
-      "name": "OpenTTD",
-      "html_url": "https://github.com/OpenTTD/OpenTTD",
-      "cover": "https://opengraph.githubassets.com/1/OpenTTD/OpenTTD",
-      "description": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
-      "editor_note": "铁路、公路、港口和那种一开局就停不下来的运输帝国。复古等距视角依旧很有魔力。",
-      "stars": 8524,
+      "id": "OpenRCT2/OpenRCT2",
+      "full_name": "OpenRCT2/OpenRCT2",
+      "owner": "OpenRCT2",
+      "name": "OpenRCT2",
+      "html_url": "https://github.com/OpenRCT2/OpenRCT2",
+      "cover": "https://opengraph.githubassets.com/1/OpenRCT2/OpenRCT2",
+      "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
+      "editor_note": "把主题公园经营搬回 CRT 屏幕：过山车、像素游客和一整套不肯退休的模拟经营系统。",
+      "stars": 16602,
       "language": "C++",
-      "license": "NOASSERTION",
-      "updated_at": "2026-11-22T02:57:45Z",
+      "license": "GPL-3.0",
+      "updated_at": "2026-11-22T16:49:03Z",
       "category": "游戏",
       "tags": [
-        "运输模拟",
-        "等距视角",
-        "沙盒"
+        "模拟经营",
+        "多人",
+        "开放世界"
       ],
       "topics": [
+        "c-plus-plus",
+        "cmake",
+        "cpp",
+        "discord",
         "game",
-        "isometric",
-        "openttd",
-        "sandbox",
-        "simulation"
+        "hacktoberfest",
+        "linux",
+        "msbuild",
+        "multiplayer",
+        "opengl",
+        "openrct2",
+        "roller-coaster",
+        "roller-coaster-tycoon",
+        "sdl2",
+        "server",
+        "simulation",
+        "visual-studio",
+        "windows"
       ],
-      "visual": "transport",
-      "curated_index": 9,
+      "visual": "rct",
+      "curated_index": 7,
       "first_seen_at": "2026-10-03T20:17:43Z"
     },
     {
@@ -50670,7 +51101,7 @@
       "stars": 26587,
       "language": "QML",
       "license": "NOASSERTION",
-      "updated_at": "2026-11-22T01:11:54Z",
+      "updated_at": "2026-11-22T16:11:11Z",
       "category": "工具",
       "tags": [
         "CRT",
@@ -50717,77 +51148,6 @@
       ],
       "visual": "pc",
       "curated_index": 6,
-      "first_seen_at": "2026-10-03T20:17:43Z"
-    },
-    {
-      "id": "libretro/RetroArch",
-      "full_name": "libretro/RetroArch",
-      "owner": "libretro",
-      "name": "RetroArch",
-      "html_url": "https://github.com/libretro/RetroArch",
-      "cover": "https://opengraph.githubassets.com/1/libretro/RetroArch",
-      "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
-      "editor_note": "一套把不同主机模拟核心收进同一个前端的复古游戏工作台。",
-      "stars": 14668,
-      "language": "C",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-21T19:46:21Z",
-      "category": "模拟器",
-      "tags": [
-        "多平台",
-        "模拟核心",
-        "手柄"
-      ],
-      "topics": [
-        "c",
-        "libretro",
-        "retroarch"
-      ],
-      "visual": "pc",
-      "curated_index": 8,
-      "first_seen_at": "2026-10-03T20:17:43Z"
-    },
-    {
-      "id": "OpenRCT2/OpenRCT2",
-      "full_name": "OpenRCT2/OpenRCT2",
-      "owner": "OpenRCT2",
-      "name": "OpenRCT2",
-      "html_url": "https://github.com/OpenRCT2/OpenRCT2",
-      "cover": "https://opengraph.githubassets.com/1/OpenRCT2/OpenRCT2",
-      "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
-      "editor_note": "把主题公园经营搬回 CRT 屏幕：过山车、像素游客和一整套不肯退休的模拟经营系统。",
-      "stars": 16601,
-      "language": "C++",
-      "license": "GPL-3.0",
-      "updated_at": "2026-11-21T17:24:04Z",
-      "category": "游戏",
-      "tags": [
-        "模拟经营",
-        "多人",
-        "开放世界"
-      ],
-      "topics": [
-        "c-plus-plus",
-        "cmake",
-        "cpp",
-        "discord",
-        "game",
-        "hacktoberfest",
-        "linux",
-        "msbuild",
-        "multiplayer",
-        "opengl",
-        "openrct2",
-        "roller-coaster",
-        "roller-coaster-tycoon",
-        "sdl2",
-        "server",
-        "simulation",
-        "visual-studio",
-        "windows"
-      ],
-      "visual": "rct",
-      "curated_index": 7,
       "first_seen_at": "2026-10-03T20:17:43Z"
     },
     {
